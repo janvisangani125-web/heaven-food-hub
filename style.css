@@ -1,0 +1,236 @@
+/* Pure CSS Stylesheet - Heaven Food Hub Frontend */
+:root {
+    --primary-red: #dc2626;
+    --primary-red-hover: #b91c1c;
+    --primary-dark: #111827;
+    --gray-bg: #f9fafb;
+    --card-border: #e5e7eb;
+    --text-main: #1f2937;
+    --text-muted: #6b7280;
+}
+
+html, body {
+    overflow-x: hidden;
+    width: 100%;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    color: var(--text-main);
+    background-color: var(--gray-bg);
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, .font-serif {
+    font-family: 'Playfair Display', Georgia, serif;
+}
+
+/* Container & Section Padding Standards */
+.container {
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+}
+
+@media (max-width: 576px) {
+    .container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+}
+
+/* Card & Grid Layout Standards */
+.card {
+    border-radius: 12px;
+    border: 1px solid var(--card-border);
+    background-color: #ffffff;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card-body, .p-card {
+    padding: 1.5rem;
+}
+
+@media (max-width: 576px) {
+    .card-body, .p-card {
+        padding: 1.15rem;
+    }
+}
+
+.food-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    background: #ffffff;
+    border: 1px solid var(--card-border);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.food-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 16px 32px rgba(220, 38, 38, 0.12) !important;
+}
+
+.food-card-img-wrapper {
+    position: relative;
+    width: 100%;
+    height: 180px;
+    overflow: hidden;
+    background-color: #f8fafc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.5rem;
+}
+
+.food-card-img {
+    max-width: 100%;
+    max-height: 100%;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    transition: transform 0.35s ease;
+}
+
+.food-card:hover .food-card-img {
+    transform: scale(1.05);
+}
+
+.food-card-body {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    padding: 1.25rem;
+}
+
+.food-card-title {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 0.35rem;
+    line-height: 1.3;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.food-card-desc {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    margin-bottom: 1rem;
+    line-height: 1.4;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    height: 2.8em;
+}
+
+.food-card-footer {
+    margin-top: auto;
+    padding-top: 0.85rem;
+    border-top: 1px solid #f3f4f6;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Form Controls & Spacing */
+.form-control, .form-select {
+    padding: 0.65rem 0.95rem;
+    border-radius: 8px;
+    border: 1px solid #d1d5db;
+    font-size: 0.9rem;
+    transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: var(--primary-red);
+    box-shadow: 0 0 0 0.25rem rgba(220, 38, 38, 0.15);
+}
+
+.form-label {
+    font-weight: 600;
+    margin-bottom: 0.45rem;
+    color: #374151;
+}
+
+/* Buttons Spacing & Touch Targets */
+.btn {
+    border-radius: 8px;
+    padding: 0.55rem 1.25rem;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.btn-sm {
+    padding: 0.4rem 0.9rem;
+    font-size: 0.825rem;
+}
+
+.btn-lg {
+    padding: 0.75rem 1.75rem;
+    font-size: 1rem;
+}
+
+/* Table Spacing & Formatting */
+.table {
+    margin-bottom: 0;
+}
+
+.table th {
+    padding: 0.9rem 1rem;
+    font-size: 0.8rem;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    background-color: #f8fafc;
+    color: #4b5563;
+    border-bottom: 2px solid #e5e7eb;
+}
+
+.table td {
+    padding: 0.9rem 1rem;
+    vertical-align: middle;
+    border-bottom: 1px solid #f3f4f6;
+}
+
+/* Header & Navbar Spacing */
+.navbar-nav .nav-link {
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+    padding-top: 0.75rem !important;
+    padding-bottom: 0.75rem !important;
+    font-size: 0.85rem;
+}
+
+/* Footer Social Icons & Link Hovers */
+.social-icon {
+    width: 36px;
+    height: 36px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.25s ease;
+}
+
+.social-icon:hover {
+    background-color: var(--primary-red) !important;
+    border-color: var(--primary-red) !important;
+    color: #ffffff !important;
+    transform: translateY(-2px);
+}
+
+.hover-danger {
+    transition: all 0.2s ease;
+}
+
+.hover-danger:hover {
+    color: var(--primary-red) !important;
+    padding-left: 2px;
+}
+
+
